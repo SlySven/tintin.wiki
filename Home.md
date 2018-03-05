@@ -10,4 +10,4 @@ Some ancient HTML map files from the [WoTMUD](https://www.wotmud.org) MUD I made
 * [Tar Valon](./tarvalon.htm)
 * [Tar Valon (for White Tower Novices)](./tarvalon_novices.htm)
 
-These files are incomplete and many years out of date so they should not be much of any spoiler to those playing nowadays...!
+These files are incomplete and many years out of date so they should not be much of any spoiler to those playing nowadays - it does not seem possible to serve them up as intended from here - you must save them locally (with the `.htm` extension as there are some inter-page links that rely on the file names) and open them in your browser - they do each contain a copy of a Java script library created by the late [Walter Zorn](http://www.walterzorn.de/en/index.htm) (who died in 2009), which is needed to provide the hover effects.
