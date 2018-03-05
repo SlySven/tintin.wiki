@@ -1,0 +1,3 @@
+Welcome to the wiki for my copy of the TinTin++ code base!
+
+There is little here as it is really just a holding area for some public resources I want to be able to refer to from elsewhere...
